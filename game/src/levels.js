@@ -1,0 +1,88 @@
+// levels.js — the six picture pairs: names, time, and where each
+// difference hides (panel coordinates, 592x500) with its reveal label.
+export const LEVELS = [
+  {
+    name: 'Harbor Dawn', place: 'a fishing port at first light', time: 150,
+    diffs: [
+      { x: 472, y: 92, r: 44, label: 'the sun changed colour' },
+      { x: 216, y: 84, r: 34, label: 'a bird flew away' },
+      { x: 85, y: 205, r: 46, label: 'the lighthouse stripes' },
+      { x: 548, y: 268, r: 36, label: 'a window went dark' },
+      { x: 363, y: 282, r: 34, label: 'the dock number' },
+      { x: 332, y: 372, r: 48, label: 'the big sail' },
+      { x: 162, y: 363, r: 34, label: 'the little flag is gone' },
+      { x: 438, y: 420, r: 36, label: 'the buoy changed colour' },
+    ],
+  },
+  {
+    name: 'The Corner Bakery', place: 'warm bread, one cat', time: 150,
+    diffs: [
+      { x: 123, y: 97, r: 36, label: 'the middle jar' },
+      { x: 500, y: 92, r: 44, label: 'the clock hands' },
+      { x: 532, y: 220, r: 32, label: 'the sourdough price' },
+      { x: 430, y: 60, r: 40, label: 'a lamp went out' },
+      { x: 128, y: 230, r: 46, label: 'the awning stripes' },
+      { x: 330, y: 264, r: 36, label: 'the cherry on top' },
+      { x: 500, y: 300, r: 36, label: 'the flower changed colour' },
+      { x: 83, y: 351, r: 36, label: "the cat's tail tip" },
+    ],
+  },
+  {
+    name: 'Forest Camp', place: 'string lights, an owl', time: 170,
+    diffs: [
+      { x: 500, y: 78, r: 44, label: 'the moon lost a bite' },
+      { x: 296, y: 195, r: 36, label: 'the middle bulb went out' },
+      { x: 150, y: 382, r: 48, label: 'the tent changed colour' },
+      { x: 400, y: 434, r: 40, label: 'an extra log on the fire' },
+      { x: 509, y: 399, r: 42, label: 'the backpack' },
+      { x: 524, y: 232, r: 42, label: 'the owl flew off' },
+      { x: 57, y: 374, r: 40, label: 'the signpost flipped' },
+      { x: 322, y: 442, r: 38, label: 'the mushroom spots' },
+      { x: 66, y: 440, r: 38, label: "the fox's tail tip" },
+    ],
+  },
+  {
+    name: 'Night Market', place: 'lanterns and noodles', time: 180,
+    diffs: [
+      { x: 84, y: 198, r: 40, label: 'the stall cat slipped away' },
+      { x: 407, y: 128, r: 38, label: 'a lantern changed colour' },
+      { x: 134, y: 252, r: 42, label: 'the fruit sign' },
+      { x: 138, y: 352, r: 44, label: 'the middle crate of fruit' },
+      { x: 214, y: 316, r: 34, label: 'the stall lantern' },
+      { x: 458, y: 307, r: 40, label: 'the noodle sign' },
+      { x: 461, y: 346, r: 32, label: 'a banner dot vanished' },
+      { x: 252, y: 264, r: 44, label: 'the umbrella stripes' },
+      { x: 296, y: 452, r: 46, label: 'the scooter changed colour' },
+    ],
+  },
+  {
+    name: 'The Coral Reef', place: 'a turtle and a chest', time: 200,
+    diffs: [
+      { x: 84, y: 368, r: 48, label: 'the coral changed colour' },
+      { x: 140, y: 356, r: 42, label: 'the tall seaweed shrank' },
+      { x: 398, y: 124, r: 36, label: "a spot on the turtle's shell" },
+      { x: 150, y: 128, r: 46, label: "the big fish's stripes" },
+      { x: 536, y: 82, r: 40, label: "the jellyfish's spots" },
+      { x: 296, y: 390, r: 48, label: 'the treasure chest opened' },
+      { x: 120, y: 472, r: 36, label: 'the starfish changed colour' },
+      { x: 428, y: 474, r: 36, label: 'the shell is gone' },
+      { x: 508, y: 448, r: 36, label: "the crab's claw shrank" },
+      { x: 238, y: 116, r: 34, label: 'the biggest bubble popped' },
+    ],
+  },
+  {
+    name: 'Snow Observatory', place: 'aurora and a telescope', time: 210,
+    diffs: [
+      { x: 260, y: 112, r: 52, label: 'the aurora changed colour' },
+      { x: 512, y: 222, r: 50, label: 'the telescope tilted' },
+      { x: 403, y: 365, r: 38, label: 'the observatory window' },
+      { x: 178, y: 224, r: 40, label: 'a puff of chimney smoke' },
+      { x: 250, y: 272, r: 38, label: 'the star on the pine' },
+      { x: 128, y: 382, r: 40, label: "the snowman's scarf" },
+      { x: 343, y: 452, r: 44, label: 'the sled changed colour' },
+      { x: 452, y: 452, r: 42, label: 'the penguin waddled off' },
+      { x: 521, y: 374, r: 38, label: 'the trail sign number' },
+      { x: 414, y: 330, r: 34, label: 'an icicle fell' },
+    ],
+  },
+];
